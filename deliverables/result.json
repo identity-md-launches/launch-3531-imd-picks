@@ -1,0 +1,14 @@
+{
+  "selectedConcept": "concepts/02-open-stadium.jpg",
+  "outputs": [
+    {"path": "artifacts/image.png", "format": "image/png", "width": 1500, "height": 500},
+    {"path": "deliverables/imd-picks-master-4500x1500.png", "format": "image/png", "width": 4500, "height": 1500}
+  ],
+  "concepts": [
+    "concepts/01-swarm-arena.jpg",
+    "concepts/02-open-stadium.jpg",
+    "concepts/03-orbital-nexus.jpg"
+  ],
+  "unmetVisualRequirements": [],
+  "review": "Local visual review completed; human brand approval recommended before publication."
+}
